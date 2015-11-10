@@ -4,7 +4,7 @@ Apresentar e exercitar a aplicação do conceito de Promises em Javascript.
 ### O Exercício 
 [jsFiddle](https://jsfiddle.net/v1dcjtvt/3/)  
   
-A sua tarefa é fazer com que o **coelho** - inicialmente em um bloco azul - atravesse os blocos passando pelo caminho destacado até chegar ao seu destino - o outro bloco azul. Para tanto, o desenvolvedor deve utilizar os métodos de movimento pertencentes ao objeto global **bunny**, descritos a seguir:
+A sua tarefa é fazer com que o **coelho** - inicialmente em um bloco azul - atravesse os blocos passando pelo caminho destacado até chegar ao seu destino - o outro bloco azul. Para tanto, o desenvolvedor deve utilizar os métodos de movimento pertencentes ao objeto global **bunny** descritos a seguir:
 
 Método  | Parâmetros | Retorno| Descrição
 ------------- | ------------- | ------------- | -------------
