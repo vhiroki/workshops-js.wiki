@@ -1,5 +1,3 @@
-## Workshop 1: Promises
-
 ### Objetivo
 Apresentar e exercitar a aplicação do conceito de Promises em Javascript.
 
@@ -21,6 +19,7 @@ Método  | Parâmetros | Retorno| Descrição
 ### Detalhes Importantes
 * Os métodos de movimento acima são **assíncronos**.
 * Não vale usar quaisquer outros métodos que não sejam os apresentados acima para mover o coelho.
+* Lib de Promises utilizada: [Q.js](https://github.com/kriskowal/q)
 
 ### Extra!
 Para quem desejar ir um pouco mais longe, preparei mais uma tarefa: o coelho deve **comer a cenoura** no bloco [4,2] e, em seguida, em qualquer bloco, **defecar**. Os métodos disponíveis para essa tarefa extra são descritos a seguir:
