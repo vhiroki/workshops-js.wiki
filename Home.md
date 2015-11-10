@@ -1,6 +1,6 @@
 # Manual de Uso dos Exercícios
 
-## Promises
+## Workshop 1: Promises
 
 ### Objetivo
 Apresentar e exercitar a aplicação do conceito de Promises em Javascript.
