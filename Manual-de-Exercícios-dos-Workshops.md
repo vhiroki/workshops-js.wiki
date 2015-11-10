@@ -30,5 +30,5 @@ Método  | Parâmetros: _callback_ | Retorno| Descrição
 **.eatCarrot(_callback_)**  | **callback [_Function_]**: Função executada após a ingestão da cenoura. Essa função possui como parâmetro o objeto **poop**, que deve ser passado como parâmetro para a função **defecate** | Objeto Promise (resolvido com o objeto **poop**) | Come a cenoura e resulta em um cocô.
 **.defecate(_poop_, _callback_)** | **poop[_Object_]**: Cocô a ser defecado <br> **callback [_Function_]**: Função executada quando a cagada termina | Objeto Promise | Move 1 bloco para baixo
 
-### Solução Esperada
+### Resultado Esperado
 Somente o [resultado](http://vhk.me/workshops-js/promises/), pois o código iremos discutir no workshop.
