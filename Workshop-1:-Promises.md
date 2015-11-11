@@ -33,4 +33,4 @@ Método  | Parâmetros: _callback_ | Retorno| Descrição
 **.defecate(_poop_, _callback_)** | **poop[_Object_]**: Cocô a ser defecado <br> **callback [_Function_]**: Função executada quando a cagada termina | Objeto Promise | Caga.
 
 ### Resultado Esperado
-Somente o [resultado](http://vhk.me/workshops-js/promises/), pois o código iremos discutir no workshop.
+Somente o [resultado](http://vhk.me/workshops-js/promises/), pois sobre o código iremos discutir no workshop.
