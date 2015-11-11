@@ -19,6 +19,7 @@ Método  | Parâmetros | Retorno| Descrição
    })`
 
 ### Detalhes Importantes
+* A tarefa é **SIMPLES**. Esqueça algoritmos de otimização, melhor caminho, caixeiro-viajante... É só fazer o coelho andar!
 * Os métodos de movimento acima são **assíncronos**.
 * Não vale usar quaisquer outros métodos que não sejam os apresentados acima para mover o coelho.
 * Lib de Promises utilizada: [Q.js](https://github.com/kriskowal/q)
